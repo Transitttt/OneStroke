@@ -1,0 +1,106 @@
+﻿id,time_s,frame,source,comment,shot,movie_s,movie_frame
+eraFirst,53.414943,3205,measured,onset 53.439,Across Time,58.414943,3505
+eraSecond,53.874943,3233,measured,onset 53.904,Across Time,58.874943,3533
+nounEggplant,74.634943,4479,measured,reference timing only,Eggplant,79.634943,4779
+nounEggplantEnd,75.044943,4503,measured,reference timing only,Eggplant,80.044943,4803
+nounTomato,78.334943,4701,measured,reference timing only,Tomato,83.334943,5001
+nounTomatoEnd,78.774943,4727,initial,reference timing only,Tomato,83.774943,5027
+nounTabby,82.014943,4921,measured,reference timing only,Tabby,87.014943,5221
+nounCat,82.454943,4948,measured,reference timing only,Tabby,87.454943,5248
+nounGod,86.164943,5170,initial,reference timing only,Proof of Existence,91.164943,5470
+letterF,90.774943,5447,analysis,reference timing only,Two Sides,95.774943,5747
+drumD1,91.024943,5462,audit,reference timing only,Two Sides,96.024943,5762
+letterM57,91.694943,5502,analysis,reference timing only,Two Sides,96.694943,5802
+drumD2,91.954943,5518,audit,reference timing only,Two Sides,96.954943,5818
+letterAM,94.494943,5670,measured,onset 94.517,AM and PM,99.494943,5970
+drumD3,94.904943,5695,audit,reference timing only,AM and PM,99.904943,5995
+letterPM,95.164943,5710,measured,onset 95.190,AM and PM,100.164943,6010
+drumD4,95.604943,5737,audit,reference timing only,Exchange,100.604943,6037
+drumD5,96.284943,5778,audit,reference timing only,Exchange,101.284943,6078
+drumD6,97.474943,5849,audit,reference timing only,Exchange,102.474943,6149
+drumD7,97.944943,5877,audit,reference timing only,Exchange,102.944943,6177
+letterS,98.164943,5890,analysis,reference timing only,Exchange,103.164943,6190
+letterM61,99.074943,5945,analysis,reference timing only,Exchange,104.074943,6245
+drumD8,99.324943,5960,audit,reference timing only,Trance,104.324943,6260
+drumD9,100.014943,6001,audit,reference timing only,Trance,105.014943,6301
+drumD10,100.254943,6016,audit,reference timing only,Trance,105.254943,6316
+tranceWordA,101.564943,6094,measured,reference timing only,Trance,106.564943,6394
+tranceA,101.844943,6111,measured,reference timing only,Trance,106.844943,6411
+tranceWordB,102.494943,6150,measured,reference timing only,Trance,107.494943,6450
+tranceB,102.784943,6168,measured,reference timing only,Trance,107.784943,6468
+riseStart,103.234943,6195,audit,reference timing only,Trance,108.234943,6495
+exec.1.solve,148.011103,8881,metrical,reference timing only,01  Register,153.011103,9181
+exec.1.send,148.241872,8895,metrical,reference timing only,01  Register,153.241872,9195
+exec.1.wait,148.472641,8909,metrical,reference timing only,01  Register,153.472641,9209
+exec.1.inc,148.70341,8923,metrical,reference timing only,01  Register,153.70341,9223
+exec.2.solve,148.934179,8937,metrical,reference timing only,02  Inscribe,153.934179,9237
+exec.2.send,149.164948,8950,metrical,reference timing only,02  Inscribe,154.164948,9250
+exec.2.wait,149.395717,8964,metrical,reference timing only,02  Inscribe,154.395717,9264
+exec.2.inc,149.626486,8978,metrical,reference timing only,02  Inscribe,154.626486,9278
+exec.3.solve,149.857255,8992,metrical,reference timing only,03  Look Back,154.857255,9292
+exec.3.send,150.088024,9006,metrical,reference timing only,03  Look Back,155.088024,9306
+exec.3.wait,150.318793,9020,metrical,reference timing only,03  Look Back,155.318793,9320
+exec.3.inc,150.549562,9033,metrical,reference timing only,03  Look Back,155.549562,9333
+exec.4.solve,150.780331,9047,metrical,reference timing only,04  Four Frames,155.780331,9347
+exec.4.send,151.0111,9061,metrical,reference timing only,04  Four Frames,156.0111,9361
+exec.4.wait,151.241869,9075,metrical,reference timing only,04  Four Frames,156.241869,9375
+exec.4.inc,151.472638,9089,metrical,reference timing only,04  Four Frames,156.472638,9389
+exec.5.solve,151.703407,9103,metrical,reference timing only,05  Carbon Paper,156.703407,9403
+exec.5.send,151.934176,9117,metrical,reference timing only,05  Carbon Paper,156.934176,9417
+exec.5.wait,152.164945,9130,metrical,reference timing only,05  Carbon Paper,157.164945,9430
+exec.5.inc,152.395714,9144,metrical,reference timing only,05  Carbon Paper,157.395714,9444
+exec.6.solve,152.626483,9158,metrical,reference timing only,06  Iris,157.626483,9458
+exec.6.send,152.857252,9172,metrical,reference timing only,06  Iris,157.857252,9472
+exec.6.wait,153.088021,9186,metrical,reference timing only,06  Iris,158.088021,9486
+exec.6.inc,153.31879,9200,metrical,reference timing only,06  Iris,158.31879,9500
+exec.7.solve,153.549559,9213,metrical,reference timing only,07  Two Pencils,158.549559,9513
+exec.7.send,153.780328,9227,metrical,reference timing only,07  Two Pencils,158.780328,9527
+exec.7.wait,154.011097,9241,metrical,reference timing only,07  Two Pencils,159.011097,9541
+exec.7.inc,154.241866,9255,metrical,reference timing only,07  Two Pencils,159.241866,9555
+exec.8.solve,154.472635,9269,metrical,reference timing only,08  Flipbook,159.472635,9569
+exec.8.send,154.703404,9283,metrical,reference timing only,08  Flipbook,159.703404,9583
+exec.8.wait,154.934173,9297,metrical,reference timing only,08  Flipbook,159.934173,9597
+exec.8.inc,155.164942,9310,metrical,reference timing only,08  Flipbook,160.164942,9610
+exec.9.solve,155.395711,9324,metrical,reference timing only,09  Aperture,160.395711,9624
+exec.9.send,155.62648,9338,metrical,reference timing only,09  Aperture,160.62648,9638
+exec.9.wait,155.857249,9352,metrical,reference timing only,09  Aperture,160.857249,9652
+exec.9.inc,156.088018,9366,metrical,reference timing only,09  Aperture,161.088018,9666
+exec.10.solve,156.318787,9380,metrical,reference timing only,10  Typeset,161.318787,9680
+exec.10.send,156.549556,9393,metrical,reference timing only,10  Typeset,161.549556,9693
+exec.10.wait,156.780325,9407,metrical,reference timing only,10  Typeset,161.780325,9707
+exec.10.inc,157.011094,9421,metrical,reference timing only,10  Typeset,162.011094,9721
+exec.11.solve,157.241863,9435,metrical,reference timing only,11  Recursion,162.241863,9735
+exec.11.send,157.472632,9449,metrical,reference timing only,11  Recursion,162.472632,9749
+exec.11.wait,157.703401,9463,metrical,reference timing only,11  Recursion,162.703401,9763
+exec.11.inc,157.93417,9477,metrical,reference timing only,11  Recursion,162.93417,9777
+exec.12.solve,158.164939,9490,metrical,reference timing only,12  Overload,163.164939,9790
+exec.12.send,158.395708,9504,metrical,reference timing only,12  Overload,163.395708,9804
+exec.12.wait,158.626477,9518,metrical,reference timing only,12  Overload,163.626477,9818
+exec.12.inc,158.857246,9532,metrical,reference timing only,12  Overload,163.857246,9832
+lastSyl1,161.854943,9712,audit,reference timing only,Count VI,166.854943,10012
+lastSyl2,162.084943,9726,audit,reference timing only,Full Page,167.084943,10026
+lastSyl3,162.314943,9739,audit,reference timing only,Full Page,167.314943,10039
+lastSyl4,162.544943,9753,audit,reference timing only,Full Page,167.544943,10053
+love1a,179.904943,10795,initial,reference timing only,Three Syllables,184.904943,11095
+love1b,180.134943,10809,initial,reference timing only,Three Syllables,185.134943,11109
+love1c,180.364943,10822,initial,reference timing only,Three Syllables,185.364943,11122
+love2a,183.624943,11018,initial,reference timing only,Paper Corner,188.624943,11318
+love2b,183.884943,11034,measured,onset 183.905,Paper Corner,188.884943,11334
+love2c,184.084943,11046,initial,reference timing only,Paper Corner,189.084943,11346
+love3a,187.704943,11263,measured,onset 187.725,Lift the Pencil,192.704943,11563
+love3b,187.864943,11272,measured,onset 187.890,Lift the Pencil,192.864943,11572
+love3c,188.054943,11284,measured,onset 188.082,Lift the Pencil,193.054943,11584
+love4a,191.334943,11481,initial,reference timing only,An Open Hand,196.334943,11781
+love4b,191.604943,11497,measured,onset 191.628,An Open Hand,196.604943,11797
+love4c,192.024943,11522,initial,reference timing only,An Open Hand,197.024943,11822
+voiceEnds,193.124943,11588,measured,reference timing only,Submission,198.124943,11888
+heartZero,194.624943,11678,measured,reference timing only,Submission,199.624943,11978
+lastUnread,195.104943,11707,measured,reference timing only,Submission,200.104943,12007
+loveDel1,197.624943,11858,initial,reference timing only,Delivered,202.624943,12158
+loveDel2,197.864943,11872,measured,onset 197.886,Delivered,202.864943,12172
+loveDel3,198.084943,11886,initial,reference timing only,Delivered,203.084943,12186
+loveUndefined,198.324943,11900,measured,onset 198.351,Delivered,203.324943,12200
+endSyl1,205.724943,12344,measured,onset 205.746,Your Stroke,210.724943,12644
+endSyl2,205.934943,12357,initial,reference timing only,Your Stroke,210.934943,12657
+endSyl3,206.164943,12370,initial,reference timing only,Your Stroke,211.164943,12670
+endSyl4,206.424943,12386,measured,onset 206.449,Your Stroke,211.424943,12686

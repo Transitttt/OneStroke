@@ -1,0 +1,23 @@
+{
+  "name": "one-stroke-each",
+  "version": "4.1.0",
+  "private": true,
+  "description": "One Stroke Each · A pencil-on-paper fan MV rendered with Canvas and WebGL",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "python -B pack.py --demo",
+    "build": "python -B pack.py",
+    "start": "node export/server.mjs",
+    "test": "node verify.mjs build/demo.html",
+    "verify:full": "node verify.mjs && node checklayers.mjs build/layers.json",
+    "hd": "node record.mjs 1920 0 13015 build/OneStroke_1080p60 38",
+    "uhd": "node record.mjs 3840 0 13015 build/OneStroke_4K60 160",
+    "check:uhd": "python -B proofs.py build/OneStroke_4K60.mp4 build/checks",
+    "check:staged": "python -B tools/check_staged.py"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

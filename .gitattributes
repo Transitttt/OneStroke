@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+fibres.js linguist-generated=true
+malelines.js linguist-generated=true
+paperlines.js linguist-generated=true
+plumes.js linguist-generated=true
